@@ -6,7 +6,7 @@ Shopping cart using **React**, **TypeScript**, **Tailwind CSS**, and **Vite**.
 
 ## Demo
 
-You can view the live demo here: [https://your-vercel-deployment-link.vercel.app](https://your-vercel-deployment-link.vercel.app)
+You can view the live demo here: [https://showcasing-products.vercel.app/](https://showcasing-products.vercel.app/)
 
 ---
 
